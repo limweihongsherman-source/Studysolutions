@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudyProblems</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial;background:#f4f7fc;color:#263348}
+header{background:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e5eaf2}
+.logo{font-size:23px;font-weight:bold;color:#2563eb}
+nav{display:flex;gap:25px;align-items:center}
+nav a{text-decoration:none;color:#526176;font-weight:bold}
+.explore{background:#2563eb;color:white;padding:12px 20px;border-radius:12px}
+.hero{padding:65px 5% 40px}
+.tag{color:#2563eb;background:#e7efff;padding:9px 15px;border-radius:30px;font-size:13px}
+h1{font-size:45px;margin:25px 0 15px}
+.hero p{color:#778398;font-size:18px;line-height:1.6}
+.search{margin-top:25px;max-width:550px;display:flex;background:white;border:1px solid #e0e6f0;border-radius:12px;padding:7px}
+.search input{border:0;outline:0;padding:13px;flex:1;min-width:0}
+.search button{background:#2563eb;color:white;border:0;border-radius:9px;padding:12px 20px;cursor:pointer}
+main{padding:25px 5% 70px}
+h2.section-title{margin-bottom:25px}
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.card{background:white;border:1px solid #e9edf4;border-radius:18px;padding:23px;min-height:300px;box-shadow:0 5px 18px #26334808;transition:.25s;animation:fade .7s both}
+.card:hover{transform:translateY(-7px);box-shadow:0 14px 30px #26334815}
+.card-icon{font-size:27px;margin-bottom:17px}
+.card h2{font-size:18px;margin-bottom:15px}
+.site{padding:13px 0;border-top:1px solid #edf0f5}
+.site a{color:#34435b;font-weight:bold;text-decoration:none}
+.site a:hover{color:#2563eb}
+.site p{font-size:13px;color:#8994a5;margin-top:6px;line-height:1.5}
+footer{background:white;border-top:1px solid #e5eaf2;padding:30px;text-align:center;color:#8994a5}
+@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1100px){.cards{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:750px){header{flex-wrap:wrap;gap:15px}nav{gap:12px;flex-wrap:wrap}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}h1{font-size:34px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">🎓 StudyProblems</div>
+<nav>
+<a href="#sites">Study sites</a>
+<a href="#about">About</a>
+<a class="explore" href="#sites">Explore</a>
+</nav>
+</header>
+
+<section class="hero">
+<span class="tag">📚 YOUR LEARNING DIRECTORY</span>
+<h1>Hand-picked study sites</h1>
+<p>Discover useful websites for learning, research, mathematics, science and more.</p>
+<div class="search">
+<input id="searchInput" placeholder="Search study websites..." oninput="searchSites()">
+<button onclick="searchSites()">Search</button>
+</div>
+</section>
+
+<main id="sites">
+<h2 class="section-title">Explore categories</h2>
+<div class="cards">
+
+<section class="card">
+<div class="card-icon">🔎</div><h2>Search & Research</h2>
+<div class="site"><a href="https://scholar.google.com" target="_blank">Google Scholar</a><p>Research papers and articles</p></div>
+<div class="site"><a href="https://wikipedia.org" target="_blank">Wikipedia</a><p>Free encyclopedia</p></div>
+<div class="site"><a href="https://britannica.com" target="_blank">Britannica</a><p>Reference articles</p></div>
+</section>
+
+<section class="card">
+<div class="card-icon">📐</div><h2>Mathematics</h2>
+<div class="site"><a href="https://desmos.com" target="_blank">Desmos</a><p>Online graphing calculator</p></div>
+<div class="site"><a href="https://geogebra.org" target="_blank">GeoGebra</a><p>Geometry and algebra</p></div>
+<div class="site"><a href="https://wolframalpha.com" target="_blank">Wolfram Alpha</a><p>Mathematical calculations</p></div>
+</section>
+
+<section class="card">
+<div class="card-icon">✍️</div><h2>Writing & Language</h2>
+<div class="site"><a href="https://merriam-webster.com" target="_blank">Merriam-Webster</a><p>Dictionary</p></div>
+<div class="site"><a href="https://thesaurus.com" target="_blank">Thesaurus</a><p>Synonyms and vocabulary</p></div>
+<div class="site"><a href="https://translate.google.com" target="_blank">Google Translate</a><p>Language translation</p></div>
+</section>
+
+<section class="card">
+<div class="card-icon">📚</div><h2>Learning</h2>
+<div class="site"><a href="https://khanacademy.org" target="_blank">Khan Academy</a><p>Free lessons</p></div>
+<div class="site"><a href="https://quizlet.com" target="_blank">Quizlet</a><p>Flashcards and revision</p></div>
+<div class="site"><a href="https://thecrashcourse.com" target="_blank">Crash Course</a><p>Video lessons</p></div>
+</section>
+
+<section class="card">
+<div class="card-icon">🔬</div><h2>Science</h2>
+<div class="site"><a href="https://ptable.com" target="_blank">Ptable</a><p>Interactive periodic table</p></div>
+<div class="site"><a href="https://phet.colorado.edu" target="_blank">PhET</a><p>Science simulations</p></div>
+</section>
+
+</div>
+</main>
+
+<footer id="about">
+<strong>StudyProblems</strong>
+<p style="margin-top:10px">A directory of useful educational resources.</p>
+<p style="margin-top:10px">© 2026 StudyProblems</p>
+</footer>
+
+<script>
+function searchSites(){
+const query=document.getElementById("searchInput").value.toLowerCase().trim();
+document.querySelectorAll(".card").forEach(card=>{
+card.style.display=card.innerText.toLowerCase().includes(query)?"":"none";
+});
+}
+</script>
+</body>
+</html>
